@@ -1,0 +1,19 @@
+{
+    "name": "Afnan",
+    "level": 3,
+    "exp": 40,
+    "health": 120,
+    "max_health": 140,
+    "mana": 50,
+    "max_mana": 70,
+    "attack": 25,
+    "defense": 10,
+    "gold": 180,
+    "weapon": "Iron Sword",
+    "armor": "Steel Armor",
+    "inventory": [
+        "Health Potion",
+        "Mana Potion"
+    ],
+    "location": "Forest"
+}
